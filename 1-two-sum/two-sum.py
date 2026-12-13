@@ -1,14 +1,11 @@
-class Solution:
+class Solution(object):
     def twoSum(self, nums, target):
-        n = len(nums)
-        dict1={}
+        n=len(nums)
+        for i in range(0,n):
+            for j in range(i+1,n):
+                 if nums[i]+nums[j]==target:
+                    return [i, j]
+        
 
-        for i in range(n):
-            rem=target-nums[i]
-            if rem in dict1:
-                return [dict1[rem],i]
-            dict1[nums[i]]=i 
-            
-
-
-
+    
+        
